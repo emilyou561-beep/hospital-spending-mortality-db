@@ -1,0 +1,9 @@
+measure_code,name,start_date,end_date
+Hybrid_HWM,Hybrid Hospital-Wide All-Cause Risk Standardized Mortality Rate,2024-07-01,2025-06-30
+MORT_30_AMI,Death rate for heart attack patients,2022-07-01,2025-06-30
+MORT_30_CABG,Death rate for CABG surgery patients,2022-07-01,2025-06-30
+MORT_30_COPD,Death rate for COPD patients,2022-07-01,2025-06-30
+MORT_30_HF,Death rate for heart failure patients,2022-07-01,2025-06-30
+MORT_30_PN,Death rate for pneumonia patients,2022-07-01,2025-06-30
+MORT_30_STK,Death rate for stroke patients,2023-07-01,2025-06-30
+MSPB-1,Medicare hospital spending per patient (Medicare Spending per Beneficiary),2024-01-01,2024-12-31
