@@ -1,0 +1,4 @@
+model,cv_r2,test_r2,test_rmse
+linear,0.318,0.358,0.57
+random forest,0.321,0.345,0.576
+xgboost,0.358,0.361,0.569
